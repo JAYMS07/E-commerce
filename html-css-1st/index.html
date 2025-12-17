@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>KILANGI – Jewellery Store</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="nav">
+    <div class="nav-left">
+      <div class="logo">KILANGI</div>
+      <nav class="nav-links">
+        <a href="#all">All Jewellery</a>
+        <a href="#gold">Gold</a>
+        <a href="#silver">Silver</a>
+        <a href="#gifting">Gifting</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+    <div class="nav-right">
+      <div class="search">
+        <input type="text" id="searchInput" placeholder="Search for Earrings.." />
+      </div>
+    </div>
+    <button class="nav-toggle" id="navToggle">☰</button>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-text">
+      <p class="eyebrow">Step into Sparkle - Pure Gold & Silver Await</p>
+      <h1>Because You Deserve to Feel Timeless.</h1>
+      <p class="sub">
+        Each piece is thoughtfully designed to celebrate your individuality,
+        blending modern elegance with lasting craftsmanship.
+      </p>
+      <button class="btn-primary">Explore the Elegance</button>
+      <div class="hero-features">
+        <span>Anti - Fade Polish</span>
+        <span>Timeless Design</span>
+        <span>Lightweight Comfort</span>
+        <span>Modern Minimal</span>
+      </div>
+    </div>
+    <div class="hero-image">
+      <!-- Replace with your jewellery image -->
+      <img src="https://images.pexels.com/photos/1191531/pexels-photo-1191531.jpeg" alt="Jewellery" />
+    </div>
+  </section>
+
+  <!-- BESTSELLERS -->
+  <section class="section" id="bestsellers">
+    <div class="section-header">
+      <h2>Explore Our Timeless Bestseller</h2>
+      <button class="link-btn">Shop Bestsellers →</button>
+    </div>
+    <div class="product-grid" id="productGrid">
+      <!-- Example product cards -->
+      <article class="product-card" data-name="TWISTED PETAL GOLD BRACELET">
+        <img src="https://images.pexels.com/photos/1158438/pexels-photo-1158438.jpeg" alt="Bracelet" />
+        <h3>TWISTED PETAL GOLD BRACELET</h3>
+        <div class="price-row">
+          <span class="price">₹7,990</span>
+          <span class="price-old">₹9,990</span>
+        </div>
+        <button class="btn-outline view-btn">View</button>
+      </article>
+
+      <article class="product-card" data-name="GOLDEN RADIANCE HOOPS">
+        <img src="https://images.pexels.com/photos/1038710/pexels-photo-1038710.jpeg" alt="Hoops" />
+        <h3>GOLDEN RADIANCE HOOPS</h3>
+        <div class="price-row">
+          <span class="price">₹4,990</span>
+          <span class="price-old">₹6,490</span>
+        </div>
+        <button class="btn-outline view-btn">View</button>
+      </article>
+
+      <article class="product-card" data-name="SILVER PETAL BRACELET">
+        <img src="https://images.pexels.com/photos/1191531/pexels-photo-1191531.jpeg" alt="Bracelet" />
+        <h3>SILVER PETAL BRACELET</h3>
+        <div class="price-row">
+          <span class="price">₹5,490</span>
+          <span class="price-old">₹7,490</span>
+        </div>
+        <button class="btn-outline view-btn">View</button>
+      </article>
+    </div>
+  </section>
+
+  <!-- COLLECTION + PROMOS -->
+  <section class="section" id="collections">
+    <div class="two-column">
+      <div class="block block-dark">
+        <p class="eyebrow">Winter Love Has Arrived..</p>
+        <h2>Shop Under 10000</h2>
+        <div class="pill-row">
+          <button class="pill">Shop Under 10000</button>
+          <button class="pill">Shop Under 20000</button>
+          <button class="pill">Shop Under 30000</button>
+          <button class="pill">E-Gift Cards</button>
+        </div>
+        <button class="btn-primary">Explore New Arrivals →</button>
+      </div>
+      <div class="block">
+        <h2>Explore Our Collection</h2>
+        <div class="collection-grid">
+          <button class="collection-item">Rings</button>
+          <button class="collection-item">Earrings</button>
+          <button class="collection-item">Pendants</button>
+          <button class="collection-item">Bracelets</button>
+          <button class="collection-item">Necklace</button>
+          <button class="collection-item">Bangles</button>
+          <button class="collection-item">Accessories</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GIFTS -->
+  <section class="section" id="gifting">
+    <h2>Gifts That Celebrate Every Moment</h2>
+    <p class="sub center">
+      Varius velit platea quis pellentesque mi et imperdiet. Dolor sit amet consectetur.
+    </p>
+    <div class="gift-grid">
+      <article class="gift-card">
+        <p class="eyebrow">BIRTHDAY</p>
+        <h3>Celebrate their special day with a timeless piece that shines as bright as they do.</h3>
+        <button class="link-btn">Shop Birthday Gifts →</button>
+      </article>
+      <article class="gift-card">
+        <p class="eyebrow">ANNIVERSARY</p>
+        <h3>Mark your love story with jewellery that symbolizes everlasting connection.</h3>
+        <button class="link-btn">Shop Anniversary Gifts →</button>
+      </article>
+      <article class="gift-card">
+        <p class="eyebrow">ENGAGEMENT</p>
+        <h3>Begin forever with a piece that captures the promise of your journey ahead.</h3>
+        <button class="link-btn">Shop Engagement Gifts →</button>
+      </article>
+    </div>
+  </section>
+
+  <!-- ETHOS & LAB GROWN -->
+  <section class="section" id="ethos">
+    <div class="two-column">
+      <div class="block">
+        <h2>Every Shape. Every Sparkle.</h2>
+        <p>
+          Every piece we create is a blend of artistry and awareness, handcrafted with precision and guided by purpose.
+        </p>
+        <p>
+          From ethically sourced materials to sustainable processes, we believe true beauty shines brightest when it's made responsibly.
+        </p>
+        <button class="link-btn">Know More →</button>
+      </div>
+      <div class="block block-badge">
+        <h2>Not Just A Trend. It's The Future.</h2>
+        <p>
+          Our lab-grown gold and silver jewellery is crafted with the same brilliance and purity as mined metals—without the compromise.
+        </p>
+        <div class="badge-grid">
+          <div class="badge">925 Sterling Silver</div>
+          <div class="badge">Certified Diamonds</div>
+          <div class="badge">Ethical Sourcing</div>
+          <div class="badge">BIS Hallmark</div>
+          <div class="badge">Customisable Designs</div>
+          <div class="badge">Free 15 Days Return & Exchange</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section" id="reviews">
+    <h2>Voices of Our Happy Customer</h2>
+    <p class="sub center">
+      Every piece we create carries a story, but nothing shines brighter than the words of those who wear them.
+    </p>
+    <div class="testimonial-row">
+      <article class="testimonial">
+        <p class="stars">★★★★★</p>
+        <p class="quote">"So pretty!"</p>
+        <p class="body">
+          I recently ordered the 'Golden Radiance Hoops' from Kilangi, and I'm absolutely in love! The craftsmanship is stunning.
+        </p>
+        <p class="name">- Harshad Mehta</p>
+      </article>
+      <article class="testimonial">
+        <p class="stars">★★★★★</p>
+        <p class="quote">"Timeless and elegant."</p>
+        <p class="body">
+          The shine is perfect and the design feels modern yet classic. Definitely my new favorite jewellery brand.
+        </p>
+        <p class="name">- Harshad Mehta</p>
+      </article>
+      <article class="testimonial">
+        <p class="stars">★★★★★</p>
+        <p class="quote">"Beautiful finish."</p>
+        <p class="body">
+          The detailing and polish are amazing. Feels premium and lightweight enough for daily wear.
+        </p>
+        <p class="name">- Harshad Mehta</p>
+      </article>
+    </div>
+    <button class="link-btn center-btn">Read More Reviews →</button>
+  </section>
+
+  <!-- RECENTLY VIEWED -->
+  <section class="section" id="recent">
+    <h2>Recently Viewed</h2>
+    <div class="recent-row" id="recentRow">
+      <!-- Filled by JS when user clicks "View" -->
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="about">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="logo">KILANGI</div>
+        <p>
+          Kilangi Jewellery is a premium brand specializing in exquisite silver and gold jewellery.
+          Known for its timeless elegance and fine craftsmanship, Kilangi offers a curated collection
+          of traditional and contemporary designs perfect for every occasion.
+        </p>
+      </div>
+      <div class="footer-col">
+        <h4>OUR COLLECTION</h4>
+        <a href="#">Rings</a>
+        <a href="#">Earrings</a>
+        <a href="#">Pendants</a>
+        <a href="#">Bracelets</a>
+        <a href="#">Necklaces</a>
+        <a href="#">Bangles</a>
+        <a href="#">Accessories</a>
+      </div>
+      <div class="footer-col">
+        <h4>POLICIES</h4>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Refund Policy</a>
+        <a href="#">Shipping Policy</a>
+        <a href="#">Terms & Condition</a>
+        <a href="#">FAQ's Policy</a>
+      </div>
+      <div class="footer-col" id="contact">
+        <h4>QUICK LINKS</h4>
+        <a href="#">All Jewellery</a>
+        <a href="#">Gold</a>
+        <a href="#">Silver</a>
+        <a href="#">Gifting</a>
+        <a href="#">About Us</a>
+        <a href="#">Contact Us</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2025 / Kilangi
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
